@@ -1,0 +1,94 @@
+/* --- Variables de Color (Paleta Profesional) --- */
+:root {
+  --bg-dark: #050a14;            /* Fondo profundo */
+  --blue-pro: #1a3a6d;           /* Azul cobalto profesional */
+  --neon-cyan: #00f2ff;          /* Neón para textos clave */
+  --glass-bg: rgba(26, 58, 109, 0.4); /* Efecto cristal */
+  --white-text: #f0f4f8;
+}
+
+/* --- Estilo del Contenedor Principal --- */
+.hero-section {
+  background: linear-gradient(rgba(5, 10, 20, 0.8), rgba(5, 10, 20, 0.8)), 
+              url('tu-imagen-bmw.jpg') no-repeat center center/cover;
+  color: var(--white-text);
+  font-family: 'Inter', sans-serif; /* Tipografía moderna sans-serif */
+}
+
+/* --- Título con Efecto Neón Blanco/Cian --- */
+.hero-title {
+  font-size: clamp(2.5rem, 6vw, 4rem);  font-weight: 800;
+  color: #fff;
+  /* Brillo sutil para jerarquía visual */
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3),
+               0 0 20px var( --neon-cyan);
+  line-height: 1.1;
+}
+
+/* --- Botón "Comenzar Ahora" (Highlight Neón) --- */
+.btn-primary {
+  background: transparent;
+  border: 2px solid var(--neon-cyan);
+  color: var(--neon-cyan);
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  /* Resplandor exterior */
+  box-shadow: 0 0 15px rgba(0, 242, 255, 0.4);
+}
+
+.btn-primary:hover {
+  background: var(--neon-cyan);
+  color: var(--bg-dark);
+  box-shadow: 0 0 30px var(--neon-cyan);
+}
+
+/* --- Widgets con Efecto Glassmorphism --- */
+.portfolio-card {
+  background: var(--glass-bg);
+  background: rgba(26, 58, 109, 0.6); /* fallback más sólido */
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 20px;
+  /* El brillo del valor numérico */
+}
+
+.portfolio-value {
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-shadow: 0 0 15px rgba(0, 242, 255, 0.6); /* Neón cian en el balance */
+}
+
+/* --- Barra de Progreso Neón --- */
+.progress-bar-neon {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  position: relative;
+}
+
+.progress-fill {
+  width: 75%;
+  height: 100%;
+  background: var(--neon-cyan);
+  box-shadow: 0 0 10px var(--neon-cyan); /* Brillo en la barra */
+}
+
+/* --- Estilo del Menú de Navegación --- */
+.nav-link {
+  color: var(--white-text);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: var(--neon-cyan);
+  text-shadow: 0 0 8px var(--neon-cyan);
+}
